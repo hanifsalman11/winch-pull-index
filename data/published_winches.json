@@ -618,5 +618,25 @@
     "layer4_lbs": 6700,
     "amps": 380,
     "date": "2026-12-01"
+  },
+  {
+    "winch_name": "4Runner",
+    "slug": "4runner-winch-pull-capacity-calculator",
+    "title": "4Runner Winch Pull Capacity, Drum Layer & Amp Calculator (2026)",
+    "description": "Calculate exact 1.5x GVWR winch capacity (9,800 lbs), mud/slope bog resistance, outer drum layer pull (6,700 lbs), and 12V 380A battery sizing for 4Runner.",
+    "winch_lbs": 10000,
+    "layer4_lbs": 6700,
+    "amps": 380,
+    "date": "2026-12-08"
+  },
+  {
+    "winch_name": "Badland Apex 12000 Winch Instructions",
+    "slug": "badland-apex-12000-winch-instructions-winch-pull-capacity-calculator",
+    "title": "Badland Apex 12000 Winch Instructions Winch Pull Capacity, Drum Layer & Amp Calculator (2026)",
+    "description": "Calculate exact 1.5x GVWR winch capacity (9,800 lbs), mud/slope bog resistance, outer drum layer pull (6,700 lbs), and 12V 380A battery sizing for Badland Apex 12000 Winch Instructions.",
+    "winch_lbs": 10000,
+    "layer4_lbs": 6700,
+    "amps": 380,
+    "date": "2026-12-08"
   }
 ]
