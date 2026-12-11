@@ -7,6 +7,12 @@
     <atom:link href="https://hanifsalman11.github.io/winch-pull-index/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
+      <title>Car Hauler Trailer Winch Pull Capacity, Drum Layer & Amp Calculator (2026)</title>
+      <link>https://hanifsalman11.github.io/winch-pull-index/car-hauler-trailer-winch-pull-capacity-calculator.html</link>
+      <guid>https://hanifsalman11.github.io/winch-pull-index/car-hauler-trailer-winch-pull-capacity-calculator.html</guid>
+      <description>Calculate exact 1.5x GVWR winch capacity (9,800 lbs), mud/slope bog resistance, outer drum layer pull (6,700 lbs), and 12V 380A battery sizing for Car Hauler Trailer.</description>
+    </item>
+    <item>
       <title>Badland Apex 12000 Winch Instructions Winch Pull Capacity, Drum Layer & Amp Calculator (2026)</title>
       <link>https://hanifsalman11.github.io/winch-pull-index/badland-apex-12000-winch-instructions-winch-pull-capacity-calculator.html</link>
       <guid>https://hanifsalman11.github.io/winch-pull-index/badland-apex-12000-winch-instructions-winch-pull-capacity-calculator.html</guid>
@@ -179,12 +185,6 @@
       <link>https://hanifsalman11.github.io/winch-pull-index/boat-trailer-winch-pull-capacity-calculator.html</link>
       <guid>https://hanifsalman11.github.io/winch-pull-index/boat-trailer-winch-pull-capacity-calculator.html</guid>
       <description>Calculate exact 1.5x GVWR winch capacity (9,800 lbs), mud/slope bog resistance, outer drum layer pull (6,700 lbs), and 12V 380A battery sizing for Boat Trailer.</description>
-    </item>
-    <item>
-      <title>Jeep Tj Winch Pull Capacity, Drum Layer & Amp Calculator (2026)</title>
-      <link>https://hanifsalman11.github.io/winch-pull-index/jeep-tj-winch-pull-capacity-calculator.html</link>
-      <guid>https://hanifsalman11.github.io/winch-pull-index/jeep-tj-winch-pull-capacity-calculator.html</guid>
-      <description>Calculate exact 1.5x GVWR winch capacity (9,800 lbs), mud/slope bog resistance, outer drum layer pull (6,700 lbs), and 12V 380A battery sizing for Jeep Tj.</description>
     </item>
   </channel>
 </rss>
