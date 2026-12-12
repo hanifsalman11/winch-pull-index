@@ -7,6 +7,12 @@
     <atom:link href="https://hanifsalman11.github.io/winch-pull-index/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
+      <title>Warn Vr Evo 10-S Winch 103253 Winch Pull Capacity, Drum Layer & Amp Calculator (2026)</title>
+      <link>https://hanifsalman11.github.io/winch-pull-index/warn-vr-evo-10-s-winch-103253-winch-pull-capacity-calculator.html</link>
+      <guid>https://hanifsalman11.github.io/winch-pull-index/warn-vr-evo-10-s-winch-103253-winch-pull-capacity-calculator.html</guid>
+      <description>Calculate exact 1.5x GVWR winch capacity (9,800 lbs), mud/slope bog resistance, outer drum layer pull (6,700 lbs), and 12V 380A battery sizing for Warn Vr Evo 10-S Winch 103253.</description>
+    </item>
+    <item>
       <title>Car Hauler Trailer Winch Pull Capacity, Drum Layer & Amp Calculator (2026)</title>
       <link>https://hanifsalman11.github.io/winch-pull-index/car-hauler-trailer-winch-pull-capacity-calculator.html</link>
       <guid>https://hanifsalman11.github.io/winch-pull-index/car-hauler-trailer-winch-pull-capacity-calculator.html</guid>
@@ -179,12 +185,6 @@
       <link>https://hanifsalman11.github.io/winch-pull-index/polaris-ranger-1000-winch-pull-capacity-calculator.html</link>
       <guid>https://hanifsalman11.github.io/winch-pull-index/polaris-ranger-1000-winch-pull-capacity-calculator.html</guid>
       <description>Calculate exact 1.5x GVWR winch capacity (3,900 lbs), mud/slope bog resistance, outer drum layer pull (3,000 lbs), and 12V 210A battery sizing for Polaris Ranger 1000.</description>
-    </item>
-    <item>
-      <title>Boat Trailer Winch Pull Capacity, Drum Layer & Amp Calculator (2026)</title>
-      <link>https://hanifsalman11.github.io/winch-pull-index/boat-trailer-winch-pull-capacity-calculator.html</link>
-      <guid>https://hanifsalman11.github.io/winch-pull-index/boat-trailer-winch-pull-capacity-calculator.html</guid>
-      <description>Calculate exact 1.5x GVWR winch capacity (9,800 lbs), mud/slope bog resistance, outer drum layer pull (6,700 lbs), and 12V 380A battery sizing for Boat Trailer.</description>
     </item>
   </channel>
 </rss>
