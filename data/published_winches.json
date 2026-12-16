@@ -658,5 +658,15 @@
     "layer4_lbs": 6700,
     "amps": 380,
     "date": "2026-12-12"
+  },
+  {
+    "winch_name": "Warn Vr Evo 10-S Winch With Synthetic Rope",
+    "slug": "warn-vr-evo-10-s-winch-with-synthetic-rope-winch-pull-capacity-calculator",
+    "title": "Warn Vr Evo 10-S Winch With Synthetic Rope Winch Pull Capacity, Drum Layer & Amp Calculator (2026)",
+    "description": "Calculate exact 1.5x GVWR winch capacity, mud/slope mire resistance, outer drum layer derating, and 12V battery amp draw for Warn Vr Evo 10-S Winch With Synthetic Rope.",
+    "winch_lbs": 10000,
+    "layer4_lbs": 6700,
+    "amps": 380,
+    "date": "2026-12-16"
   }
 ]
